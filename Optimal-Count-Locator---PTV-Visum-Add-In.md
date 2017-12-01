@@ -1,12 +1,18 @@
+# DISCLAIMER
+
+_**This is an free copy of the depreciated product, offered several years ago at PTV Visum MarketPlace. The product is not mainained anymore. You can freely use it, or copy the code snippets to make your solutions. Though, there is no guarantee anymore.**_
+
+***
+
 
 ## Optimal Count Locator
 
 This add-on uses Visum Assignment results to determine most efficient set of Traffic Count Locations. 
-For more general info Visit i2 blogspot post regarding OCL
+For more general info Visit i2 blogspot post regarding OCL: http://intelligent-infrastructure.blogspot.com/2012/03/optimal-count-locator-ocl-for-visum.html
 
 ### Install
 
-To run application unzip attached .rar file into Visum_Installation_Folder/Exe/AddIns/
+To run application put folder into Visum AddIns folder.
 Restart Visum application (all opened Visum applications).
 When Visum starts Add-On should be available via Menu->Scripts->Intelligent-Infrastructure->Optimal Count Locator
 All modules needed to run script are by default installed with Visum. In case of any import problem try to re-install Visum with with full Python installation.
